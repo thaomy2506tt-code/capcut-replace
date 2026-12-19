@@ -4,8 +4,8 @@
    Thay nhân vật video bằng ảnh của bạn (GitHub Pages)
    - Tải video gốc (mp4) và 1+ ảnh của bạn.
    - Vẽ vùng nhân vật bằng cách bấm từng điểm lên preview video.
-// -  Ảnh chỉ được áp dụng trong vùng đã vẽ; ngoài vùng giữ nguyên video.
-// - Khuôn mặt: ảnh của bạn được dùng nguyên vẹn (giữ nguyên khuôn mặt).
+   - Ảnh chỉ được áp dụng trong vùng đã vẽ; ngoài vùng giữ nguyên video.
+   - Khuôn mặt: ảnh của bạn được dùng nguyên vẹn (giữ nguyên khuôn mặt).
 // ============================================================ */
 
 const state = {
