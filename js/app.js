@@ -321,6 +321,9 @@ async function exportVideo() {
     if (canvasTrack) stream.addTrack(canvasTrack);
   } catch (e) { /* bỏ qua */ }
 
+  // cần video đang phát để audio của nó chảy vào AudioContext
+  try { video.currentTime = 0; video.play(); } catch (e) {}
+
   let actx = null;
   try {
     actx = new AudioContext();
